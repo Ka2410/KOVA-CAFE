@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ka2410.github.io/KOVA-CAFE/sitemap.xml
